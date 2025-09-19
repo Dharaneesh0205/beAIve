@@ -1,5 +1,5 @@
 "use client";
-
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { CheckCircle, Mail } from "lucide-react";
 
@@ -67,7 +67,7 @@ export default function Vision() {
                             </motion.a>
 
                             <p className="text-xs sm:text-sm text-gray-200 mt-3 sm:mt-4">
-                                Explore how beAIve can fit into your organization's wellness and healthcare strategy.
+                                Explore how beAIve can fit into your organization&apos;s wellness and healthcare strategy.
                             </p>
                         </motion.div>
                     </motion.div>
@@ -81,10 +81,13 @@ export default function Vision() {
                     >
                         <div className="relative">
                             <div className="w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full flex items-center justify-center">
-                                <img
+                                <Image
                                     src="/beAIve Logo/Icon Only/PNGs/icon_full-color_large.png"
                                     alt="beAIve Logo"
+                                    width={400}
+                                    height={400}
                                     className="w-[250px] h-[250px] sm:w-[300px] sm:h-[300px] lg:w-[400px] lg:h-[400px] object-contain rounded-full"
+                                    priority
                                 />
                             </div>
                             <div className="absolute inset-0 rounded-full animate-pulse" />

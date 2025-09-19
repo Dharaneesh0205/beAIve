@@ -45,7 +45,7 @@ export default function WhatIsBeAIve() {
                             beAIve is built for people and organizations who want to stay ahead of health risks. By turning everyday smartphones into non-invasive health scanners, beAIve empowers employees, citizens, and patients to track and improve their wellness with ease.
                         </p>
                         <p>
-                            Whether it's for corporate wellness, insurance risk assessment, or early detection of lifestyle-related diseases, beAIve provides a reliable, accessible, and scalable solution.
+                            Whether it&apos;s for corporate wellness, insurance risk assessment, or early detection of lifestyle-related diseases, beAIve provides a reliable, accessible, and scalable solution.
                         </p>
                     </div>
                 </motion.div>

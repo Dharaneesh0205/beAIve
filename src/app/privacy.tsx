@@ -2,7 +2,6 @@ import React from "react";
 
 const PrivacyPolicy = () => (
     <div className="max-w-3xl mx-auto py-16 px-4 text-purple-900">
-    // This file has been moved to /privacy/page.tsx for Next.js App Router compatibility.
         <h1 className="text-3xl font-bold mb-6 text-purple-700">Privacy Policy</h1>
         <p className="mb-2 font-semibold">Effective Date: [Insert Date]</p>
         <p className="mb-4">Region of Operation: ASEAN (Malaysia, Singapore, Indonesia, Philippines, Thailand, Vietnam, Brunei, Cambodia, Laos, Myanmar)</p>

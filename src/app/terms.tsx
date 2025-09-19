@@ -2,7 +2,6 @@ import React from "react";
 
 const TermsAndConditions = () => (
     <div className="max-w-3xl mx-auto py-16 px-4 text-purple-900">
-    // This file has been moved to /terms/page.tsx for Next.js App Router compatibility.
         <h1 className="text-3xl font-bold mb-6 text-purple-700">Terms & Conditions</h1>
         <p className="mb-2 font-semibold">Effective Date: [Insert Date]</p>
         <h2 className="text-xl font-bold mt-8 mb-2">1. Acceptance of Terms</h2>
